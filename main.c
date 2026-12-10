@@ -10,23 +10,23 @@ int main(){
   }
   printf ("%lld\n" , tien); 
   else if ( k <= 100 ){
-    tien = 50ll x 1678 + ( k- 50 ) x 1734;
+    tien = 50ll * 1678 + ( k- 50 ) * 1734;
   } 
   printf ("%lld\n" , tien);
   else if ( k <= 200 ){
-    tien = 50ll x 1678 + 50ll x 1734 + ( k- 100 ) x 2014;
+    tien = 50ll * 1678 + 50ll * 1734 + ( k- 100 ) * 2014;
   }
   printf ("%lld\n" , tien);
   else if ( k <= 300 ){
-    tien = 50ll x 1678 + 50ll x 1734 + 100ll x 2014 + ( k-200 ) x 2536;
+    tien = 50ll * 1678 + 50ll * 1734 + 100ll * 2014 + ( k-200 ) * 2536;
   }
   printf ("%lld\n" , tien);  
   else if ( k <= 400 ){
-    tien = 50ll x 1678 + 50ll x 1734 + 100ll x 2014 + 100ll x 2536 + ( k-300 ) x 2834;
+    tien = 50ll * 1678 + 50ll * 1734 + 100ll * 2014 + 100ll * 2536 + ( k-300 ) * 2834;
   }
   printf ("%lld\n" , tien);  
   else if ( k > 400 ){
-    tien = 2927ll x ( k - 400 );
+    tien = 2927ll * ( k - 400 );
   }
   return 0;
 }
