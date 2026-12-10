@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main(){
-  long long k;
+  int k;
   scanf("%d", &k);
   long long tien = 0;
   if (k <= 50) {
