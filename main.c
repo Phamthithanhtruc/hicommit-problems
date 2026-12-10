@@ -1,5 +1,5 @@
 #include <stdio.h>
-int main() {
+int main(){
   long long k;
   if (scanf("%lld" , &k) != 1){
     return 0;
@@ -8,15 +8,15 @@ int main() {
   if (k <= 50) {
     tien = k * 1678;
   }else if ( k <= 100 ){
-    tien = 50ll x 1678 + ( k- 50 ) x 1734;
+    tien = 50ll x 1678 + ( k- 50 ) x 1734
   }else if ( k <= 200 ){
-    tien = 50ll x 1678 + 50ll x 1734 + ( k- 100 ) x 2014;
+    tien = 50ll x 1678 + 50ll x 1734 + ( k- 100 ) x 2014
   }else if ( k <= 300 ){
-    tien = 50ll x 1678 + 50ll x 1734 + 100ll x 2014 + ( k-200 ) x 2536;
+    tien = 50ll x 1678 + 50ll x 1734 + 100ll x 2014 + ( k-200 ) x 2536
   }else if ( k <= 400 ){
-    tien = 50ll x 1678 + 50ll x 1734 + 100ll x 2014 + 100ll x 2536 + ( k-300 ) x 2834;
+    tien = 50ll x 1678 + 50ll x 1734 + 100ll x 2014 + 100ll x 2536 + ( k-300 ) x 2834
   }else if ( k > 400 ){
-    tien = 2927ll x ( k - 400 );
+    tien = 2927ll x ( k - 400 )
   }
   return 0;
 }
