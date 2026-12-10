@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main(){
   double d;
-  double tien = 0;
+  int tien = 0;
   scanf ("%lf" , &d);
   if ( d <= 1 ){
     tien = d * 15000;
@@ -10,6 +10,6 @@ int main(){
   }else {
     tien = 1 * 15000 + 4 * 13000 + (d − 5) * 11000;
   }
-  printf ("%0lf" , tien);
+  printf ("%d" , tien);
   return 0;
 }
