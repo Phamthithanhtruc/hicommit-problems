@@ -5,9 +5,9 @@ int main() {
   bmi = w/((h / 100) * (h / 100));
   if ( bmi < 18.5 ){
     printf ("UNDERWEIGHT\n");
-  }else if ( BMI < 24.999 ){
+  }else if ( bmi < 24.999 ){
     printf ("NORMAL\n");
-  }else if ( BMI < 30 ){
+  }else if ( bmi < 30 ){
     printf ("OVERWEIGHT\n");
   }else {
     printf ("OBESE\n");
