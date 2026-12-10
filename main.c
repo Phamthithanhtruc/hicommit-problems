@@ -24,7 +24,7 @@ int main(){
   }
  
   else {
-    tien = 2927ll * ( k - 400 );
+    tien = 2927LL * ( k - 400 );
   }
 
    printf ("%lld\n" , tien);  
