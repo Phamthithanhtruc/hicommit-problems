@@ -5,11 +5,11 @@ int main(){
   scanf ("%lf" , &d);
   if ( d <= 1 ){
     tien = d * 15000;
-  }else if ( d ≤ 5 ){
+  }else if ( d <= 5 ){
     tien = 1 * 15000 + (d − 1) * 13000;
   }else {
     tien = 1 × 15000 + 4 × 13000 + (d − 5) × 11000;
   }
-  pritf ("%0lf" , tien)
+  printf ("%0lf" , tien);
   return 0;
 }
