@@ -15,8 +15,8 @@ int main(){
        d = 28;
   }
   if (d <= d){
-    printf("VALID\n"); }
-  else {
+    printf("VALID\n"); 
+  }else {
     printf("INVALID\n");
   }   
   return 0;
