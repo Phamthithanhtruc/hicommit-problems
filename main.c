@@ -15,7 +15,7 @@ int main() {
   if ( d > 0 && d >= 1 && d <= d){
     printf("VALID\n");
   }else {
-    printf("INVALID");
+    printf("INVALID\n");
   }   
   return 0;
-  }
+}  
