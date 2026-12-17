@@ -1,5 +1,5 @@
 #include <stdio.h>
-int switch() {
+switch() {
   double gpa, min;
   int abs;
   scanf("%lf %lf %d" , &gpa, &min ,&abs);
