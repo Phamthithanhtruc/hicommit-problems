@@ -8,6 +8,7 @@ int main() {
   }else if ( min < 4.0 ){
     printf("FAIL_SUBJECT\n");
   }
+    break;
   if ( gpa >= 8.0 && min >= 7.0 ){
     printf("EXCELLENT\n");
   }else if ( gpa >= 6.5 && min >= 5.0 ){
