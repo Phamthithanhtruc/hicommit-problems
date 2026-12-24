@@ -7,6 +7,6 @@ int main() {
     dem ++;
     n /= 10; 
   }while (n>0);
-  printf("%d", dem");
+  printf("%lld", dem");
   return 0;
 }
