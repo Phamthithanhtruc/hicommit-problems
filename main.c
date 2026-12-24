@@ -6,6 +6,6 @@ int main() {
   for( i = 1; i <= n; i++ ){
     res *= 1;
   }
-  printf("%lld" , res);
+  printf("%d" , res);
   return 0;
 }
