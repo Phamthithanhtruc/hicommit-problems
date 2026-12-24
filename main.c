@@ -6,7 +6,7 @@ int main() {
   do {
     dem ++;
     n/=10; 
-  }while (n>0)
+  }while (n>0);
   printf("so chu so: %\n, dem");
   return 0;
 }
