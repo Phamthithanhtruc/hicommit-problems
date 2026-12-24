@@ -4,7 +4,7 @@ int main() {
   long long res = 1;
   scanf("%d", &n);
   for( i = 1; i <= n; i++ ){
-    res *= 1;
+    res *= i;
   }
   printf("%d" , res);
   return 0;
