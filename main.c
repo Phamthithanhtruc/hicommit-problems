@@ -1,12 +1,12 @@
 #include <stdio.h>
 int main() {
-  int n;
-  scanf("%lld" , &n);
+  long long n;
+  scanf(("%lld" , &n) !=1);
   int dem = 0;
   do {
     dem ++;
-    n/=10; 
+    n /= 10; 
   }while (n>0);
-  printf("so chu so: %\n, dem");
+  printf("%d", dem");
   return 0;
 }
