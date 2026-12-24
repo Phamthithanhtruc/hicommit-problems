@@ -14,7 +14,7 @@ int main() {
     else{
       bangKhong++;
     }
-    printf("%d %d %d", demDuong, demAm, bangKhong);
   }
+  printf("%d %d %d", demDuong, demAm, bangKhong);
   return 0;
 }
