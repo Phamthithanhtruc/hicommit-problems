@@ -8,7 +8,7 @@ int main() {
     if ( t > 0){
       demDuong++;
     }
-    else if ( t > 0 ){
+    else if ( t < 0 ){
       demAm++;
     }
     else{
