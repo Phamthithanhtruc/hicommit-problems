@@ -3,10 +3,10 @@
 int main() {
   int m, n, i = 1, j = 1;
   scanf("%d%d", &m, &n);
-  for ( i = 1, i <= m, i ++){
+  for ( i = 1; i <= m; i ++){
     printf("*"); 
   }
-    for ( j = 1, j <= n, j++ )
+    for ( j = 1; j <= n; j++ )
     printf("*");
   }
   return 0;
