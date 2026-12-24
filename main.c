@@ -1,10 +1,10 @@
 #include <stdio.h>
 int main() {
-  int n;
+  int n, i;
   scanf("%d", &n);
   for( i = 1; i <= n; i++ ){
-    giaithua *= 1;
+    res *= 1;
   }
-  printf("%d" , n,giaithua);
+  printf("%d" , n,res);
   return 0;
 }
